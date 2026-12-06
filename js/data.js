@@ -1,4 +1,14 @@
 // STEP 1 (Part C): Campus Cafe items.
+const items = [
+  { id: 1, title: "Latte", category: "Drinks", price: 4 },
+  { id: 2, title: "Matcha Latte", category: "Drinks", price: 6 },
+  { id: 3, title: "Water", category: "Drinks", price: 0 },
+  { id: 4, title: "Chocolate Muffin", category: "Snacks", price: 3 },
+  { id: 5, title: "Croissant", category: "Snacks", price: 4 },
+  { id: 6, title: "Chicken Sandwich", category: "Meals", price: 9 },
+  { id: 7, title: "Caesar Salad", category: "Meals", price: 8 },
+  { id: 8, title: "Beef Wrap", category: "Meals", price: 10 }
+];
 // Make an array called items with 8 or more objects.
 // Each object has: id, title, category, price (a number).
 // Use the categories exactly as written on the buttons: Drinks, Snacks, Meals.
