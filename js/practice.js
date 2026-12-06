@@ -9,8 +9,6 @@ function show(text) {
   results.appendChild(li);
 }
 
-// Example of using it (you can delete this line):
-show("Warm-up page is working");
 
 // Task 1: Variables
 const name = "Lillian";
